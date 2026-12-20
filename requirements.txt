@@ -1,0 +1,4 @@
+
+---
+
+## Шаг 2. `requirements.txt`
