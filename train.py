@@ -1,4 +1,4 @@
-# src/train.py
+# train.py
 import os
 import joblib
 import pandas as pd
