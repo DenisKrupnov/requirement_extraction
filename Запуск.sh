@@ -1,5 +1,5 @@
 # 1. Обучение и оценка
-python src/train.py
+python train.py
 
-# 2. Обработка примера документа
-python src/pipeline.py
+# 2. Обработка документа
+python pipeline.py
