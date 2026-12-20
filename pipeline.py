@@ -1,4 +1,4 @@
-# src/pipeline.py
+# pipeline.py
 import os
 import sys
 import joblib
