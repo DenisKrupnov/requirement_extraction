@@ -1,4 +1,4 @@
-# src/extract_entities.py
+# extract_entities.py
 import re
 
 ACTORS = ['система', 'пользователь', 'администратор', 'клиент', 'сервер']
